@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # AI Resume Analyzer
 
 ## Overview
