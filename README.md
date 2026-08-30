@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AI Resume Analyzer
 
 ## Overview
@@ -102,3 +103,7 @@ The app also supports `OPENAI_API_KEY` as a fallback environment variable name f
 - Resume files are stored in the local `uploads/` folder.
 - The application uses SQLAlchemy ORM for secure database access.
 - If the database tables are not created automatically, use `schema.sql` to create them manually.
+=======
+# AI-Resume-Analyzer
+AI Resume Analyzer is a Flask web app using the Google Gemini API to evaluate resumes against job descriptions. It provides ATS scores, keyword insights, and improvement tips, with secure MySQL storage, user authentication, and a responsive Bootstrap 5 interface.
+>>>>>>> a1660671427778a111d2a92cfb58c432a21823d5
